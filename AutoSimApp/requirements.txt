@@ -1,0 +1,4 @@
+PySide6
+PyOpenGL 
+PyOpenGL_accelerate 
+numpy
